@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>2026년도 신입 행정직원 기초 역량 강화 교육 안내</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@400;500;600;700&family=Noto+Sans+KR:wght@300;400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --navy-deep: #0F2942;
+    --navy: #1B3A5C;
+    --navy-soft: #33547A;
+    --gold: #B8933F;
+    --gold-soft: #E4D3A8;
+    --paper: #FAF9F6;
+    --paper-shade: #F1EFE9;
+    --ink: #1C1C1C;
+    --ink-soft: #5B6470;
+    --line: #D8D2C4;
+    --white: #FFFFFF;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+
+  body {
+    background: linear-gradient(180deg, #E4E9EE 0%, #EFEDE7 100%);
+    font-family: 'Noto Sans KR', sans-serif;
+    color: var(--ink);
+    display: flex;
+    justify-content: center;
+    padding: 32px 12px;
+    min-height: 100vh;
+  }
+
+  .card {
+    width: 100%;
+    max-width: 640px;
+    background: var(--paper);
+    box-shadow: 0 30px 70px -25px rgba(15, 41, 66, 0.35);
+    position: relative;
+    overflow: hidden;
+    border: 1px solid var(--line);
+  }
+
+  /* ---------- HEADER ---------- */
+  .header {
+    background: linear-gradient(160deg, var(--navy-deep) 0%, var(--navy) 55%, var(--navy-soft) 100%);
+    color: var(--white);
+    padding: 40px 28px 48px;
+    position: relative;
+    overflow: hidden;
+  }
+  .header::before {
+    content: "";
+    position: absolute;
+    top: -55%;
+    right: -25%;
+    width: 320px;
+    height: 320px;
+    border: 1px solid rgba(255,255,255,0.08);
+    border-radius: 50%;
+  }
+  .eyebrow {
+    font-family: 'Space Mono', monospace;
+    font-size: 11px;
+    letter-spacing: 0.24em;
+    text-transform: uppercase;
+    color: var(--gold-soft);
+    margin-bottom: 18px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    position: relative;
+    z-index: 2;
+  }
+  .eyebrow::before { content: ""; width: 22px; height: 1px; background: var(--gold-soft); }
+
+  .header h1 {
+    font-family: 'Noto Serif KR', serif;
+    font-weight: 600;
+    font-size: 24px;
+    line-height: 1.5;
+    letter-spacing: -0.01em;
+    position: relative;
+    z-index: 2;
+  }
+  .header .subtitle {
+    margin-top: 14px;
+    font-size: 13px;
+    color: rgba(255,255,255,0.72);
+    line-height: 1.7;
+    position: relative;
+    z-index: 2;
+  }
+  .host-row {
+    margin-top: 28px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    position: relative;
+    z-index: 2;
+  }
+  .host-row .org { font-family: 'Noto Serif KR', serif; font-size: 14px; font-weight: 600; }
+  .host-row .dept { font-size: 11.5px; color: var(--gold-soft); padding-left: 10px; border-left: 1px solid rgba(255,255,255,0.3); }
+
+  /* ---------- SECTION LABEL ---------- */
+  .sec-label {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 20px;
+  }
+  .sec-label .num {
+    font-family: 'Space Mono', monospace;
+    font-size: 11px;
+    color: var(--gold);
+    border: 1px solid var(--gold);
+    width: 22px; height: 22px;
+    display: flex; align-items: center; justify-content: center;
+  }
+  .sec-label h2 {
+    font-family: 'Noto Serif KR', serif;
+    font-size: 16px;
+    font-weight: 600;
+    color: var(--navy-deep);
+  }
+
+  /* ---------- INFO ---------- */
+  .info {
+    padding: 36px 28px 8px;
+    border-bottom: 1px solid var(--line);
+  }
+  .info-list { border: 1px solid var(--line); }
+  .info-row { display: flex; border-bottom: 1px solid var(--line); }
+  .info-row:last-child { border-bottom: none; }
+  .info-key {
+    width: 84px; flex-shrink: 0;
+    background: var(--paper-shade);
+    font-family: 'Space Mono', monospace;
+    font-size: 11px;
+    color: var(--navy);
+    padding: 14px 10px;
+    display: flex; align-items: center;
+    letter-spacing: 0.03em;
+  }
+  .info-val {
+    padding: 14px 16px;
+    font-size: 13.5px;
+    line-height: 1.7;
+    color: var(--ink);
+  }
+  .info-val .note { display: block; font-size: 12px; color: var(--ink-soft); margin-top: 3px; }
+  .headcount {
+    margin: 18px 0 32px;
+    padding: 14px 18px;
+    background: var(--navy-deep);
+    color: var(--white);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 13px;
+  }
+  .headcount b { font-family: 'Noto Serif KR', serif; font-size: 20px; color: var(--gold-soft); margin-left: 6px; }
+
+  /* ---------- GOAL ---------- */
+  .goal { padding: 8px 28px 36px; border-bottom: 1px solid var(--line); }
+  .goal-box {
+    padding: 18px 20px;
+    background: var(--paper-shade);
+    border-left: 3px solid var(--gold);
+    font-size: 13px; line-height: 1.8; color: var(--navy-deep);
+    margin-bottom: 16px;
+  }
+  .goal-cols { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+  .goal-col {
+    border: 1px solid var(--line);
+    padding: 16px;
+  }
+  .goal-col .t { font-family: 'Noto Serif KR', serif; font-weight: 600; font-size: 13.5px; color: var(--navy-deep); margin-bottom: 8px; }
+  .goal-col .d { font-size: 12px; line-height: 1.7; color: var(--ink-soft); }
+
+  /* ---------- SCHEDULE ---------- */
+  .schedule { padding: 36px 28px; background: var(--navy-deep); color: var(--white); }
+  .schedule .sec-label h2 { color: var(--white); }
+  .schedule .sec-label .num { color: var(--gold-soft); border-color: var(--gold-soft); }
+
+  .day-block { margin-bottom: 22px; border: 1px solid rgba(255,255,255,0.15); }
+  .day-block:last-child { margin-bottom: 0; }
+  .day-head {
+    display: flex; justify-content: space-between; align-items: center;
+    padding: 12px 16px;
+    background: rgba(255,255,255,0.06);
+    border-bottom: 1px solid rgba(255,255,255,0.15);
+  }
+  .day-head .d-title { font-family: 'Noto Serif KR', serif; font-size: 14px; font-weight: 600; }
+  .day-head .d-date { font-family: 'Space Mono', monospace; font-size: 11px; color: var(--gold-soft); }
+  .time-row { display: flex; padding: 10px 16px; border-bottom: 1px dashed rgba(255,255,255,0.1); font-size: 12.5px; }
+  .time-row:last-child { border-bottom: none; }
+  .time-row .tm { width: 92px; flex-shrink: 0; font-family: 'Space Mono', monospace; font-size: 11px; color: var(--gold-soft); padding-top: 1px; }
+  .time-row .ct { color: rgba(255,255,255,0.85); line-height: 1.6; }
+  .time-row.lunch { color: rgba(255,255,255,0.5); font-style: italic; }
+
+  /* ---------- SPEAKERS ---------- */
+  .speakers { padding: 36px 28px; border-bottom: 1px solid var(--line); }
+  .sp-note { font-size: 12px; color: var(--ink-soft); line-height: 1.7; }
+
+  /* ---------- LOCATION ---------- */
+  .location { padding: 36px 28px; }
+  .loc-addr { font-size: 13.5px; font-weight: 500; color: var(--navy-deep); margin-bottom: 4px; }
+  .loc-sub { font-size: 12.5px; color: var(--ink-soft); margin-bottom: 20px; }
+  .loc-item { display: flex; gap: 10px; padding: 10px 0; border-top: 1px solid var(--line); font-size: 12.5px; line-height: 1.7; }
+  .loc-item .tag {
+    flex-shrink: 0; width: 56px;
+    font-family: 'Space Mono', monospace; font-size: 10.5px; color: var(--gold);
+    padding-top: 2px;
+  }
+  .loc-warn {
+    margin-top: 16px; padding: 12px 16px;
+    background: var(--paper-shade); border-left: 3px solid var(--navy);
+    font-size: 12px; color: var(--navy-deep); line-height: 1.7;
+  }
+
+  /* ---------- FOOTER ---------- */
+  .footer {
+    padding: 22px 28px 28px;
+    border-top: 1px solid var(--line);
+    display: flex; justify-content: space-between; align-items: center;
+    font-size: 11px; color: var(--ink-soft);
+  }
+  .footer .mark { font-family: 'Noto Serif KR', serif; font-weight: 600; color: var(--navy); }
+
+  @media (max-width: 420px) {
+    .goal-cols { grid-template-columns: 1fr; }
+    .header h1 { font-size: 21px; }
+    .info-key { width: 68px; font-size: 10px; padding: 12px 8px; }
+    .time-row .tm { width: 74px; }
+  }
+
+  @media print {
+    body { background: var(--white); padding: 0; }
+    .card { box-shadow: none; }
+  }
+</style>
+</head>
+<body>
+
+<div class="card">
+
+  <div class="header">
+    <div class="eyebrow">CMC EDUCATION NOTICE</div>
+    <h1>2026년도 신입 행정직원<br>기초 역량 강화 교육 안내</h1>
+    <div class="subtitle">CMC 구성원으로서의 안정적인 온보딩을 위한<br>필수 교육 과정을 안내드립니다.</div>
+    <div class="host-row">
+      <span class="org">가톨릭중앙의료원</span>
+      <span class="dept">교육팀 주최 · 주관</span>
+    </div>
+  </div>
+
+  <div class="info">
+    <div class="sec-label"><span class="num">01</span><h2>교육 개요</h2></div>
+    <div class="info-list">
+      <div class="info-row">
+        <div class="info-key">교육명</div>
+        <div class="info-val">2026년도 신입 행정직원 기초 역량 강화 교육</div>
+      </div>
+      <div class="info-row">
+        <div class="info-key">교육대상</div>
+        <div class="info-val">2025.07 ~ 2026.07 신규 입사자 中 학교법인·의료원 및 산하기관 정규직 발령 또는 시용평가 중인 행정직원
+          <span class="note">※ 간호 업무 행정직군 제외</span>
+        </div>
+      </div>
+      <div class="info-row">
+        <div class="info-key">교육일정</div>
+        <div class="info-val">2026. 10. 21.(수) ~ 10. 23.(금) <span class="note">3일간, 매일 08:00 시작</span></div>
+      </div>
+      <div class="info-row">
+        <div class="info-key">교육장소</div>
+        <div class="info-val">가톨릭중앙의료원 교육실
+          <span class="note">서울 서초구 반포대로 222, 성의교정 대학본관 3층</span>
+        </div>
+      </div>
+    </div>
+    <div class="headcount">
+      <span>기관별 교육대상 총계</span>
+      <span>총 <b>41</b>명</span>
+    </div>
+  </div>
+
+  <div class="goal">
+    <div class="sec-label"><span class="num">02</span><h2>교육 목표</h2></div>
+    <div class="goal-box"><b>CMC 구성원으로서의 안정적인 온보딩 지원</b></div>
+    <div class="goal-cols">
+      <div class="goal-col">
+        <div class="t">조직 이해</div>
+        <div class="d">조직의 특성과 구성원에 대한 이해를 바탕으로, 조직에 대한 소속감과 자부심을 형성할 수 있다.</div>
+      </div>
+      <div class="goal-col">
+        <div class="t">업무 역량 강화</div>
+        <div class="d">현업 환경에 안정적으로 온보딩하기 위해 필요한 기초 업무 스킬을 습득할 수 있다.</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="schedule">
+    <div class="sec-label"><span class="num">03</span><h2>교육 일정표</h2></div>
+
+    <div class="day-block">
+      <div class="day-head"><span class="d-title">1일차 · 역량강화(1)</span><span class="d-date">10.21(수)</span></div>
+      <div class="time-row"><span class="tm">08:00-08:30</span><span class="ct">과정 소개, OT</span></div>
+      <div class="time-row"><span class="tm">08:30-09:30</span><span class="ct">병원 조직에서 행정직의 역할</span></div>
+      <div class="time-row"><span class="tm">09:30-12:00</span><span class="ct">CMC, 만나서 반가워</span></div>
+      <div class="time-row lunch"><span class="tm">12:00-13:00</span><span class="ct">점심 식사</span></div>
+      <div class="time-row"><span class="tm">13:00-17:00</span><span class="ct">나 이해하기 : 심오피스</span></div>
+    </div>
+
+    <div class="day-block">
+      <div class="day-head"><span class="d-title">2일차 · 역량강화(2)</span><span class="d-date">10.22(목)</span></div>
+      <div class="time-row"><span class="tm">08:30-12:00</span><span class="ct">일잘러의 업무 습관</span></div>
+      <div class="time-row lunch"><span class="tm">12:00-13:00</span><span class="ct">점심 식사</span></div>
+      <div class="time-row"><span class="tm">13:00-17:00</span><span class="ct">세대 공감, 함께 성장하는 팔로워십</span></div>
+    </div>
+
+    <div class="day-block">
+      <div class="day-head"><span class="d-title">3일차 · 영성 CS</span><span class="d-date">10.23(금)</span></div>
+      <div class="time-row"><span class="tm">08:30-09:30</span><span class="ct">영성 CS 마인드</span></div>
+      <div class="time-row"><span class="tm">09:30-12:00</span><span class="ct">환자 경험 공감 1</span></div>
+      <div class="time-row lunch"><span class="tm">12:00-13:00</span><span class="ct">점심 식사</span></div>
+      <div class="time-row"><span class="tm">13:00-16:00</span><span class="ct">환자 경험 공감 2 (현장실습)</span></div>
+      <div class="time-row"><span class="tm">16:00-17:00</span><span class="ct">병원 조직문화 & 비즈니스 스킬</span></div>
+    </div>
+  </div>
+
+  <div class="speakers">
+    <div class="sec-label"><span class="num">04</span><h2>강사진</h2></div>
+    <p class="sp-note">1일차 조직 이해 과정은 내부강사가, 팀빌딩·업무습관·세대공감 과정은 외부 전문강사가 진행합니다. 3일차 영성 CS 과정은 내부강사가 진행합니다.
+      <br>※ 교육일정에 따라 투입되는 강사가 변경될 수 있습니다.</p>
+  </div>
+
+  <div class="location">
+    <div class="sec-label"><span class="num">05</span><h2>오시는 길</h2></div>
+    <div class="loc-addr">가톨릭중앙의료원 교육실</div>
+    <div class="loc-sub">서울 서초구 반포대로 222, 성의교정 대학본관 3층</div>
+    <div class="loc-item"><span class="tag">지하철</span><span>3·7·9호선 고속터미널역 4번 출구에서 도보 10분</span></div>
+    <div class="loc-item"><span class="tag">셔틀버스</span><span>2호선 서초역 7번 출구에서 셔틀버스 이용</span></div>
+    <div class="loc-warn">개인 차량 주차 지원이 불가하오니 대중교통을 이용해 주시기 바랍니다.</div>
+  </div>
+
+  <div class="footer">
+    <span class="mark">가톨릭중앙의료원</span>
+    <span>문의 : 교육팀 [연락처 기재]</span>
+  </div>
+
+</div>
+
+</body>
+</html>
